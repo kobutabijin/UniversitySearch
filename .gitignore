@@ -1,0 +1,32 @@
+node_modules
+out
+release
+結果
+tmp-test-output
+*.tsbuildinfo
+
+# ローカルビルド・配布物
+*.exe
+*.exe.part*
+*.part
+*.zip
+*.7z
+
+# ローカル設定・秘密情報
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# OS・エディタ・一時ファイル
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+~$*
+
+# clone失敗時に作られた入れ子リポジトリ
+/UniversitySearch/

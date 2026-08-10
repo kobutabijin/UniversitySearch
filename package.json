@@ -1,0 +1,36 @@
+{
+  "name": "unisearch-navi",
+  "version": "1.0.0",
+  "description": "大学学部・学科リサーチアプリ UniSearch Navi",
+  "author": "UniSearch Navi",
+  "main": "./out/main/index.js",
+  "private": true,
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "typecheck": "tsc -p tsconfig.node.json --noEmit && tsc -p tsconfig.web.json --noEmit",
+    "pack:win:portable": "npm run build && electron-builder --win portable --x64 --publish never",
+    "pack:win:dir": "npm run build && electron-builder --win dir --x64 --publish never"
+  },
+  "dependencies": {
+    "cheerio": "1.2.0",
+    "electron-store": "8.2.0",
+    "exceljs": "4.4.0",
+    "robots-parser": "3.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.1",
+    "@types/react": "18.3.31",
+    "@types/react-dom": "18.3.7",
+    "@vitejs/plugin-react": "4.7.0",
+    "electron": "31.7.7",
+    "electron-builder": "24.13.3",
+    "electron-vite": "2.3.0",
+    "playwright": "1.48.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "tsx": "4.23.5",
+    "typescript": "5.9.3",
+    "vite": "5.4.21"
+  }
+}

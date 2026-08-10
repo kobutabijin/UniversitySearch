@@ -1,0 +1,220 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Yu Gothic', 'Hiragino Kaku Gothic ProN', 'Meiryo', system-ui, sans-serif;
+  background: #f4f6fb;
+  color: #1f2430;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: #2f5597;
+  color: white;
+}
+
+.app-header h1 {
+  font-size: 20px;
+  margin: 0;
+}
+
+.header-actions button {
+  margin-left: 8px;
+}
+
+.app-main {
+  flex: 1;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 860px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.panel {
+  background: white;
+  border-radius: 10px;
+  padding: 18px 22px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.panel h2 {
+  margin-top: 0;
+  font-size: 16px;
+}
+
+.hint {
+  font-size: 13px;
+  color: #5a6270;
+  line-height: 1.6;
+}
+
+.field-label {
+  display: block;
+  font-size: 12px;
+  font-weight: bold;
+  margin: 10px 0 4px;
+  color: #333;
+}
+
+input[type='text'],
+input[type='password'],
+select,
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccd2dc;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.button-row {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.button-row select {
+  flex: 1;
+  min-width: 0;
+}
+
+.button-row button {
+  flex-shrink: 0;
+}
+
+.url-list {
+  margin-top: 6px;
+  max-height: 260px;
+  overflow-y: auto;
+  border: 1px solid #e2e6ee;
+  border-radius: 6px;
+  padding: 8px;
+  background: #fafbfd;
+}
+
+.url-list-row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.url-list-row + .url-list-row {
+  margin-top: 8px;
+}
+
+.url-list-row input,
+.url-list-row textarea {
+  flex: 1;
+  min-width: 0;
+}
+
+.condition-frame-textarea {
+  resize: vertical;
+  font-size: 13px;
+}
+
+.mode-toggle {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  margin: 10px 0 4px;
+  font-size: 13px;
+}
+
+.mode-toggle label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.url-remove-button {
+  flex-shrink: 0;
+  width: 30px;
+  padding: 8px 0;
+  line-height: 1;
+  color: #a13a3a;
+}
+
+button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #ccd2dc;
+  background: #f0f2f7;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+button.primary {
+  background: #2f5597;
+  color: white;
+  border-color: #2f5597;
+}
+
+.status {
+  margin-top: 10px;
+  font-size: 13px;
+  background: #eef3ff;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+.progress-log {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #444;
+  background: #f8f9fb;
+  border-radius: 6px;
+  padding: 8px 14px;
+  max-height: 140px;
+  overflow-y: auto;
+}
+
+.app-footer {
+  padding: 14px 24px;
+  font-size: 12px;
+  color: #666;
+  text-align: center;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: white;
+  border-radius: 10px;
+  padding: 24px;
+  width: 420px;
+  max-width: 90vw;
+}
